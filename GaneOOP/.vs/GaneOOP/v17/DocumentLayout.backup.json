@@ -1,0 +1,80 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\subhan\\source\\repos\\ganeoop\\ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\subhan\\source\\repos\\ganeoop\\ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|GaneOOP||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\subhan\\source\\repos\\ganeoop\\ganeoop\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeDocumentMoniker": "GaneOOP\\Form1.cs",
+              "ToolTip": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeToolTip": "GaneOOP\\Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:31:11.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GaneOOP",
+              "DocumentMoniker": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\GaneOOP.csproj",
+              "RelativeDocumentMoniker": "GaneOOP\\GaneOOP.csproj",
+              "ToolTip": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\GaneOOP.csproj",
+              "RelativeToolTip": "GaneOOP\\GaneOOP.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-20T17:26:21.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeDocumentMoniker": "GaneOOP\\Form1.cs",
+              "ToolTip": "C:\\Users\\Subhan\\source\\repos\\GaneOOP\\GaneOOP\\Form1.cs [Design]",
+              "RelativeToolTip": "GaneOOP\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:25:35.495Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\bin\Debug\GaneOOP.exe.config
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\bin\Debug\GaneOOP.exe
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\bin\Debug\GaneOOP.pdb
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.csproj.AssemblyReference.cache
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.Form1.resources
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.Properties.Resources.resources
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.csproj.GenerateResource.cache
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.csproj.CoreCompileInputs.cache
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.exe
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.pdb
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.exe.config
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\bin\Debug\EZInput.dll
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\bin\Debug\EZInput.xml
+C:\Users\Subhan\source\repos\GaneOOP\GaneOOP\obj\Debug\GaneOOP.csproj.Up2Date
+C:\Users\lenovo\Downloads\GaneOOP\GaneOOP\obj\Debug\GaneOOP.csproj.AssemblyReference.cache
+C:\Users\lenovo\Downloads\GaneOOP\GaneOOP\obj\Debug\GaneOOP.exe
+C:\Users\lenovo\Downloads\GaneOOP\GaneOOP\obj\Debug\GaneOOP.pdb

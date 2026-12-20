@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\lenovo\\downloads\\ganeoop\\ganeoop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|C:\\Users\\lenovo\\Downloads\\GaneOOP\\ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|GaneOOP||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\lenovo\\downloads\\ganeoop\\ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|c:\\users\\lenovo\\downloads\\ganeoop\\ganeoop\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F8BA40C1-8DFD-4D75-8761-FCDE06724C1E}|GaneOOP\\GaneOOP.csproj|solutionrelative:ganeoop\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "GaneOOP\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.Designer.cs",
+              "RelativeToolTip": "GaneOOP\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:49:11.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeDocumentMoniker": "GaneOOP\\Form1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeToolTip": "GaneOOP\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:45:42.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GaneOOP",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\GaneOOP.csproj",
+              "RelativeDocumentMoniker": "GaneOOP\\GaneOOP.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\GaneOOP.csproj",
+              "RelativeToolTip": "GaneOOP\\GaneOOP.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-20T17:45:42.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.cs",
+              "RelativeDocumentMoniker": "GaneOOP\\Form1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\GaneOOP\\GaneOOP\\Form1.cs [Design]",
+              "RelativeToolTip": "GaneOOP\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:45:44.413Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
